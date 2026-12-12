@@ -13,7 +13,7 @@ require (
 	github.com/blinklabs-io/adder v0.47.0
 	github.com/blinklabs-io/gouroboros v0.221.0
 	github.com/glebarez/sqlite v1.11.0
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/kelseyhightower/envconfig v1.4.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/spf13/cobra v1.10.2
