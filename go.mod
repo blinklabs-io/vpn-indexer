@@ -9,7 +9,7 @@ require (
 	github.com/aws/aws-sdk-go-v2 v1.51.0
 	github.com/aws/aws-sdk-go-v2/config v1.33.30
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.1
-	github.com/aws/smithy-go v1.31.0
+	github.com/aws/smithy-go v1.31.1
 	github.com/blinklabs-io/adder v0.47.0
 	github.com/blinklabs-io/gouroboros v0.221.0
 	github.com/glebarez/sqlite v1.11.0
