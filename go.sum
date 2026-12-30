@@ -55,12 +55,12 @@ github.com/blinklabs-io/adder v0.50.4 h1:8qPggccNPkQ9ZmiZ0cooExjC26tFaV/ZnpwtD18
 github.com/blinklabs-io/adder v0.50.4/go.mod h1:Ovb3EEG80687/1xBT19FmkhMXe+16val9aG/IqZJCmA=
 github.com/blinklabs-io/go-bip39 v0.2.0 h1:rHYih+JzqaFVuP+UfvByKTAdJPeYtlvZu49yUGrZUk8=
 github.com/blinklabs-io/go-bip39 v0.2.0/go.mod h1:9Bp7a+XDc/KTPOqNnS7T/v1vH2lDXpmjM0GArwvOQL4=
-github.com/blinklabs-io/gouroboros v0.229.0 h1:zG/e2KRfgoU67+lriV5srbyPA2g7hu/swGfvINxlqgw=
-github.com/blinklabs-io/gouroboros v0.229.0/go.mod h1:ImglylxLwMNHsHVwGZNtU2wHQoWBBHAQp6+MLdeATWA=
+github.com/blinklabs-io/gouroboros v0.230.0 h1:uh4AgCVK4DGY7TsOMx1xHUkvEigRxkyoa113WN3tN4k=
+github.com/blinklabs-io/gouroboros v0.230.0/go.mod h1:oT/mIUelpR5apGHk8GTL+l2c2Tg4WxJyDv+B2nD4Zzs=
 github.com/blinklabs-io/ouroboros-mock v0.22.1 h1:YUMF1SnFcd0qC0TBX7pB0lsyizNgQtGqUWXFG7JhkzI=
 github.com/blinklabs-io/ouroboros-mock v0.22.1/go.mod h1:wIZO4zBZejn2er5smfv3Ttx7Dhmj2Ioy7KDSjErV65I=
-github.com/blinklabs-io/plutigo v0.13.3 h1:HbwwthboFgEeZ+A7QiIEMZ9HA1HCK0veuK+eqgiSmpc=
-github.com/blinklabs-io/plutigo v0.13.3/go.mod h1:sp/s911Nfka3i+CFiX8H3qed7Bf7I2iDZ/0oWCQqeRs=
+github.com/blinklabs-io/plutigo v0.13.6 h1:LQKD09ml88GtegQ2XbjWvkQDEvi6rJpOHX1PKfFJnm8=
+github.com/blinklabs-io/plutigo v0.13.6/go.mod h1:wIJM02m5JkC6csXayIcOX8dYgsRoR7WbqZ0pwVRAzuQ=
 github.com/btcsuite/btcd v0.20.1-beta/go.mod h1:wVuoA8VJLEcwgqHBwHmzLRazpKxTv13Px/pDuV7OomQ=
 github.com/btcsuite/btcd/btcec/v2 v2.5.1 h1:zDnj4h0PTlFz69xIhoGGXYkkkYxPgTv/AfjBxQQLlnE=
 github.com/btcsuite/btcd/btcec/v2 v2.5.1/go.mod h1:jCw+V1Y+1y1AruEuF21h2wkWXiPBlAPE78UJHxwqdDk=
